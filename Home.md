@@ -23,9 +23,10 @@ For each study on the card, choose one of the options below.
 
 **Notes (reasons, sources you checked, what you plan to write)**
 <br>
-Use the notes text box to record your assessment, the sources you checked, and any change you made on Wikipedia. This helps us document the reviews and improve the cards.
+Use the notes text box to record your assessment, the sources you checked, and any change you made on Wikipedia. This helps us document the reviews and improve the design of Review Cards.
 
 **Save**
+<br>
 Your entries are kept as a draft while you type. The card counts as reviewed only when you click **Save review**. Reviewed cards show **✓ reviewed** in the list.
 
 </details>
