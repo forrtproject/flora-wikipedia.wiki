@@ -11,9 +11,6 @@ If you decide to change the text of a Wikipedia article, make and publish the ed
 
 <br>
 
-**Your decision** 
-<br>
-
 For each study on the card, choose one of the options below.
 
 | Choose | When |
