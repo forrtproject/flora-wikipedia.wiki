@@ -14,7 +14,7 @@ If you decide to change the article, make and publish the edit on Wikipedia firs
 **Your decision** 
 <br>
 
-Each study on the card has its own decision. Choose one option per study.
+For each study on the card, choose one of the options below.
 
 | Choose | When |
 |:---|:---|
