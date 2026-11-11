@@ -21,7 +21,7 @@ For each study on the card, choose one of the options below.
 | **Needs more checking first** | You are not sure yet. For example, you could not get a paper, or the sources seem to disagree. |
 | **Skip (not my area / no access)** | You did not review this study. |
 
-**Notes**
+**Text box: Notes (reasons, sources you checked, what you plan to write)**
 Use the notes to record your assessment, the sources you checked, and any change you made on Wikipedia. This helps us document the reviews and improve the cards.
 
 **Save**
