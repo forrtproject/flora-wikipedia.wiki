@@ -3,7 +3,7 @@ Welcome to the flora-wikipedia wiki!
 # FAQ
 
 <details>
-<summary><strong>How do I record my review on a Review Card?</strong></summary>
+<summary><h3>How do I record my review on a Review Card?</h3></summary>
 
 <br>
 If you decide to change the article, make and publish the edit on Wikipedia first. Then come back to the card and fill in the form. If you decide not to edit, you can fill in the form straight away.
