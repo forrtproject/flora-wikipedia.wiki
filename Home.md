@@ -22,6 +22,7 @@ For each study on the card, choose one of the options below.
 | **Skip (not my area / no access)** | You did not review this study. |
 
 **Text box: Notes (reasons, sources you checked, what you plan to write)**
+<br>
 Use the notes to record your assessment, the sources you checked, and any change you made on Wikipedia. This helps us document the reviews and improve the cards.
 
 **Save**
