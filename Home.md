@@ -7,8 +7,6 @@ Welcome to the flora-wikipedia wiki!
 
 <br>
 
-<summary><strong>How do I record my review on a Review Card?</strong></summary>
-
 If you decide to change the text of a Wikipedia article, make and publish the edit on Wikipedia before doing anything else.
 
 <br>
