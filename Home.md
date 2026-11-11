@@ -7,7 +7,7 @@ Welcome to the flora-wikipedia wiki!
 
 <br>
 
-If you decide to change the article, make and publish the edit on Wikipedia first. Then come back to the card and fill in the form. If you decide not to edit, you can fill in the form straight away.
+If you decide to change the text of a Wikipedia article, make and publish the edit on Wikipedia before doing anything else.
 
 <br>
 
