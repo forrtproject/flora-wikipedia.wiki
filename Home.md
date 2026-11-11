@@ -4,11 +4,11 @@ Welcome to the flora-wikipedia wiki!
 
 <details>
 <summary><h3>How do I record my review on a Review Card?</h3></summary>
-
 <br>
 If you decide to change the article, make and publish the edit on Wikipedia first. Then come back to the card and fill in the form. If you decide not to edit, you can fill in the form straight away.
 
-**Your decision**
+**Your decision** 
+<br>
 Each study on the card has its own decision. Choose one option per study.
 
 | Choose | When |
