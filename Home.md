@@ -62,6 +62,8 @@ Anyone can edit most Wikipedia articles, with or without an account. We recommen
   - **Fully protected:** editable only by administrators.
 - **If you can't edit a page,** the Edit button shows "View source". Post your suggested change on the article's talk page instead, and record "I raised it on the talk page" on the card.
 
+
+<details>
 <summary><h3>What is a talk page on Wikipedia?</h3></summary>
 <br>
 
