@@ -21,8 +21,66 @@ This project is funded by UK Research and Innovation (UKRI) as part of the Makin
 
 ## FAQ
 
+### Wikipedia
 <details>
-<summary><h3>How do I record my review on a Review Card?</h3></summary>
+<summary><h4>I want to edit an article: Do I need a Wikipedia account?</h4></summary>
+
+<br>
+
+Anyone can edit most Wikipedia articles, with or without an account. We recommend creating a free account before you start:
+- **Your edits are linked to your username.** Without an account, Wikipedia gives you a temporary account. It expires after a while and is tied to a browser.
+- **You can edit more pages, in time.** Some articles are protected:
+  - **Semi-protected:** editable by accounts that are at least 4 days old and have made at least 10 edits. 
+  - **Extended confirmed:** editable only by accounts that are at least 30 days old and have made at least 500 edits.
+  - **Fully protected:** editable only by administrators.
+- **If you can't edit a page,** the Edit button shows "View source". Post your suggested change on the article's talk page instead, and record "I raised it on the talk page" on the card.
+
+
+</details>
+<details>
+<summary><h4>What is a talk page on Wikipedia?</h4></summary>
+
+<br>
+
+Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of the article. Editors use it to discuss changes, raise concerns and reach agreement before or after editing the article. Everything posted there is public and kept in the page's history, so earlier discussions stay available to read.
+
+</details>
+
+
+### FLoRA
+</details>
+
+<details>
+<summary><h4>What is a FLoRA and how is it related to flora-wikipedia efforts?</h4></summary>
+
+<br>
+
+FLoRA stands for the FORRT Library of Reproduction and Replication Attempts. It aims to track attempts to reproduce and replicate published findings across the sciences and humanities. FLoRA links each original study to the replications that tested it, using the papers’ DOIs. The flora-wikipedia project uses these links to search English Wikipedia for articles that cite an original study. It then checks whether the same article also cites the replication. Each article found this way gets a review card, which volunteers use to decide whether the article should mention the replication.
+<br>
+
+FLoRA is used only to find articles worth checking. Its labels, such as “failed” or “mixed”, are not a verdict on a study, and FLoRA should not be cited as a source on Wikipedia.
+
+</details>
+
+</details>
+
+<details>
+<summary><h4>Where can I find more information about flora-wikipedia?</h4></summary>
+<br>
+The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</a> is where you can find flora-wikipedia's latest developments.<br><br>
+
+</details>
+
+### Working on the reviews
+<details>
+<summary><h4>If a card is marked as audited, should I review it as well?</h4></summary>
+<br>
+You can, but it should not be your focus. Audited cards have been reviewed and audited by at least 3 people, so our trust in these decisions is fairly high. **If you disagree with a review**, then you should write your own review. 
+
+</details>
+
+<details>
+<summary><h4>How do I record my review on a Review Card?</h4></summary>
 
 <br>
 
@@ -49,62 +107,6 @@ Use the notes text box to record your assessment, the sources you checked, and a
 Your entries are kept as a draft while you type. The card counts as reviewed only when you click **Save review**. Reviewed cards show **✓ reviewed** in the list.
 
 </details>
-
-### Wikipedia
-<details>
-<summary><h3>I want to edit an article: Do I need a Wikipedia account?</h3></summary>
-
-<br>
-
-Anyone can edit most Wikipedia articles, with or without an account. We recommend creating a free account before you start:
-- **Your edits are linked to your username.** Without an account, Wikipedia gives you a temporary account. It expires after a while and is tied to a browser.
-- **You can edit more pages, in time.** Some articles are protected:
-  - **Semi-protected:** editable by accounts that are at least 4 days old and have made at least 10 edits. 
-  - **Extended confirmed:** editable only by accounts that are at least 30 days old and have made at least 500 edits.
-  - **Fully protected:** editable only by administrators.
-- **If you can't edit a page,** the Edit button shows "View source". Post your suggested change on the article's talk page instead, and record "I raised it on the talk page" on the card.
-
-
-</details>
-<details>
-<summary><h3>What is a talk page on Wikipedia?</h3></summary>
-
-<br>
-
-Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of the article. Editors use it to discuss changes, raise concerns and reach agreement before or after editing the article. Everything posted there is public and kept in the page's history, so earlier discussions stay available to read.
-
-</details>
-
-
-### FLoRA
-</details>
-
-<details>
-<summary><h3>What is a FLoRA and how is it related to flora-wikipedia efforts?</h3></summary>
-
-<br>
-
-FLoRA stands for the FORRT Library of Reproduction and Replication Attempts. It aims to track attempts to reproduce and replicate published findings across the sciences and humanities. FLoRA links each original study to the replications that tested it, using the papers’ DOIs. The flora-wikipedia project uses these links to search English Wikipedia for articles that cite an original study. It then checks whether the same article also cites the replication. Each article found this way gets a review card, which volunteers use to decide whether the article should mention the replication.
-<br>
-
-FLoRA is used only to find articles worth checking. Its labels, such as “failed” or “mixed”, are not a verdict on a study, and FLoRA should not be cited as a source on Wikipedia.
-
-</details>
-
-</details>
-
-<details>
-<summary><h3>Where can I find more information about flora-wikipedia?</h3></summary>
-<br>
-The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</a> is where you can find flora-wikipedia's latest developments.<br><br>
-
-</details>
-
-### Working on the reviews
-<details>
-<summary><h3>If a card is marked as audited, should I review it as well?</h3></summary>
-<br>
-You can, but it should not be your focus. Audited cards have been reviewed and audited by at least 3 people, so our trust in these decisions is fairly high. **If you disagree with a review**, then you should write your own review. 
 
 Potential questions to address: 
 
