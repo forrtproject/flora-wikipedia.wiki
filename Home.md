@@ -64,8 +64,13 @@ Anyone can edit most Wikipedia articles, with or without an account. We recommen
 - **If you can't edit a page,** the Edit button shows "View source". Post your suggested change on the article's talk page instead, and record "I raised it on the talk page" on the card.
 
 
+</details>
+
 <details>
 <summary><h3>What is a talk page on Wikipedia?</h3></summary>
 
-Every Wikipedia article has a talk page, linked by the “Talk” tab at the top of the article. Editors use it to discuss changes, raise concerns and reach agreement before or after editing the article. Everything posted there is public and kept in the page’s history, so earlier discussions stay available to read.
+<br>
 
+Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of the article. Editors use it to discuss changes, raise concerns and reach agreement before or after editing the article. Everything posted there is public and kept in the page's history, so earlier discussions stay available to read.
+
+</details>
