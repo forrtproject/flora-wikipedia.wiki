@@ -89,10 +89,14 @@ Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of 
 </details>
 
 <details>
-<summary><h3>What is a FLoRA?</h3></summary>
+<summary><h3>What is a FLoRA and how is it related to flora-wikipedia efforts?</h3></summary>
 
 <br>
 
 FLoRA stands for the FORRT Library of Reproduction and Replication Attempts. It aims to track attempts to reproduce and replicate published findings across the sciences and humanities.
+<br>
+FLoRA links each original study to the replications that tested it, using the papers’ DOIs. The flora-wikipedia project uses these links to search English Wikipedia for articles that cite an original study. It then checks whether the same article also cites the replication. Each article found this way gets a review card, which volunteers use to decide whether the article should mention the replication.
+<br>
+FLoRA is used only to find articles worth checking. Its labels, such as “failed” or “mixed”, are not a verdict on a study, and FLoRA should not be cited as a source on Wikipedia.
 
 </details>
