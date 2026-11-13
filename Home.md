@@ -1,6 +1,6 @@
 Welcome to the flora-wikipedia wiki!
 
-## Purpose
+## Aim
 Many studies have failed to replicate their original findings. Yet, when Wikipedia articles cite these studies, only 12.8% mention that the findings could not be replicated.  For instance, a survey of English Wikipedia in October 2026 found 586 original studies from FLoRA, the FORRT Library of Reproduction and Replication Attempts, cited in articles. Only 65 of them (11%) had their replication cited on the same page. This toolkit helps volunteers check these articles and improve them where needed.
 <br>
 
