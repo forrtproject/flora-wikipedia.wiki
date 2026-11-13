@@ -75,15 +75,6 @@ Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of 
 
 </details>
 
-<details>
-<summary><h3>What is a talk page on Wikipedia?</h3></summary>
-
-<br>
-
-Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of the article. Editors use it to discuss changes, raise concerns and reach agreement before or after editing the article. Everything posted there is public and kept in the page's history, so earlier discussions stay available to read.
-
-</details>
-
 
 
 </details>
