@@ -30,3 +30,17 @@ Use the notes text box to record your assessment, the sources you checked, and a
 Your entries are kept as a draft while you type. The card counts as reviewed only when you click **Save review**. Reviewed cards show **✓ reviewed** in the list.
 
 </details>
+
+
+<details>
+<summary><h3>Do I need a Wikipedia account?</h3></summary>
+
+<br>
+
+Anyone can edit most Wikipedia articles, with or without an account. We recommend creating a free account before you start:
+- **Your edits are linked to your username.** Without an account, Wikipedia gives you a temporary account. It expires after a while and is tied to a browser.
+- **You can edit more pages, in time.** Some articles are protected:
+  - **Semi-protected:** editable by accounts that are at least 4 days old and have made at least 10 edits. 
+  - **Extended confirmed:** editable only by accounts that are at least 30 days old and have made at least 500 edits.
+  - **Fully protected:** editable only by administrators.
+- **If you can't edit a page,** the Edit button shows "View source". Post your suggested change on the article's talk page instead, and record "I raised it on the talk page" on the card.
