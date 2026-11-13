@@ -109,3 +109,12 @@ FLoRA is used only to find articles worth checking. Its labels, such as “faile
 The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</a> is where you can find flora-wikipedia's latest developments.<br><br>
 
 </details>
+
+
+Potential questions to address: 
+
+- If a page is marked as audited, should I review it as well?
+
+- How do I review an article with multiple issues?
+
+- Why is wikipedia important for academic purposes?
