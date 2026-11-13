@@ -15,7 +15,8 @@ You don't need technical skills. You do not need access to a Wikipedia account. 
 Take extra care with articles about living people and health topics, and don't review a card about your own work. The other pages of this wiki explain each step in more detail.
 
 
-
+## Funding
+This project is funded by UK Research and Innovation (UKRI) as part of the Making Replications Count project (https://forrt.org/marco/).
 
 ## FAQ
 
