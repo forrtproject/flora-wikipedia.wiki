@@ -130,6 +130,6 @@ FloRA Wikipedia was made by (alphabetically) Subramanya Prasad Chandrashekar, Jo
 
 
 ## Contact
-Please contact the RepNote Team on [this Google form if you find issues (link needs to be inserted)]() and [this Google form for general feedback(link needs to be inserted)].
+Please contact the Flora-Wikipedia Team on [this Google form if you find issues (link needs to be inserted)]() and [this Google form for general feedback(link needs to be inserted)].
 </details>
 
