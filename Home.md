@@ -83,3 +83,16 @@ Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of 
 Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of the article. Editors use it to discuss changes, raise concerns and reach agreement before or after editing the article. Everything posted there is public and kept in the page's history, so earlier discussions stay available to read.
 
 </details>
+
+
+
+</details>
+
+<details>
+<summary><h3>What is a FLoRA?</h3></summary>
+
+<br>
+
+FLoRA stands for the FORRT Library of Reproduction and Replication Attempts. It aims to track attempts to reproduce and replicate published findings across the sciences and humanities.
+
+</details>
