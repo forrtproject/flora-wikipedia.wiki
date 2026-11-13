@@ -103,8 +103,7 @@ FLoRA is used only to find articles worth checking. Its labels, such as “faile
 </details>
 
 <details>
-<summary>Where can I find more information about flora-wikipedia?</summary>
-
+<summary><h3>Where can I find more information about flora-wikipedia?</h3></summary>
 <br>
 The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</a> is where you can find flora-wikipedia's latest developments.<br><br>
 
