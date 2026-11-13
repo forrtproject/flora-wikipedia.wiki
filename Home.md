@@ -99,3 +99,13 @@ FLoRA stands for the FORRT Library of Reproduction and Replication Attempts. It 
 FLoRA is used only to find articles worth checking. Its labels, such as “failed” or “mixed”, are not a verdict on a study, and FLoRA should not be cited as a source on Wikipedia.
 
 </details>
+
+</details>
+
+<details>
+<summary>Where can I find more information about flora-wikipedia?</summary>
+
+<br>
+The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</a> is where you can find flora-wikipedia's latest developments.<br><br>
+
+</details>
