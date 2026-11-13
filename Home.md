@@ -52,7 +52,7 @@ Your entries are kept as a draft while you type. The card counts as reviewed onl
 
 
 <details>
-<summary><h3>Do I need a Wikipedia account?</h3></summary>
+<summary><h3>I want to edit an article: Do I need a Wikipedia account?</h3></summary>
 
 <br>
 
