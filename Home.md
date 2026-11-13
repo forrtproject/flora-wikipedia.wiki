@@ -46,6 +46,12 @@ Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of 
 
 </details>
 
+<details>
+<summary><h4>Why are replications important in Wikipedia articles?</h4></summary>
+<br>
+While Wikipedia often is not (and should not be) a primary source for researchers and people in academia, the general public generally relies on Wikipedia to be correct. Replications can help to discern between replicable and generalizable research findings (and consensus), and findings from individual studies that could not be replicated. 
+Unsuccessful replications do not necessarily mean that an original study is wrong.
+</details>
 
 ### FLoRA
 </details>
@@ -108,11 +114,13 @@ Your entries are kept as a draft while you type. The card counts as reviewed onl
 
 </details>
 
-Potential questions to address: 
+<details>
+<summary><h4>How do I review an article with multiple (missing) citations?</h4></summary>
+<br>
+The review card changes based on the amount of issues (and missing citations). If there are multiple studies to cite, each one gets an individual option to check for the review card. Please be more detailed in the notes of reviews with multiple studies.
+</details>
 
-- How do I review an article with multiple issues?
 
-- Why is wikipedia important for academic purposes?
 
 
 
