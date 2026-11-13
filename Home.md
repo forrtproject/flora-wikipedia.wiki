@@ -2,7 +2,9 @@ Welcome to the flora-wikipedia wiki!
 
 ## Purpose
 Many studies have failed to replicate their original findings. Yet, when Wikipedia articles cite these studies, only 12.8% mention that the findings could not be replicated.  For instance, a survey of English Wikipedia in October 2026 found 586 original studies from FLoRA, the FORRT Library of Reproduction and Replication Attempts, cited in articles. Only 65 of them (11%) had their replication cited on the same page. This toolkit helps volunteers check these articles and improve them where needed.
+<br>
 The toolkit is a set of review cards, one for each Wikipedia article. Each card shows the sentence that cites the original study, what the original and the replication found, and a suggestion for what, if anything, could change. AI prepared the cards, and nobody has checked them yet. They are a starting point, not an instruction.
+<br>
 Your task would be is to read the card and the sources, and then decide. If an edit is needed, you make it on Wikipedia yourself, in your own words. English Wikipedia does not allow AI-written article text. Then you record your decision on the card. Often deciding not to edit the Wikipedia is a common and useful answer: a failed replication does not by itself make a claim made in the Wikipedia article wrong.
 You don't need technical skills. You acesse to Wikipedia account, some time, and to be comfortable reading research papers. Take extra care with articles about living people and health topics, and don't review a card about your own work. The other pages of this wiki explain each step in more detail.
 
