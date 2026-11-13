@@ -61,3 +61,9 @@ Anyone can edit most Wikipedia articles, with or without an account. We recommen
   - **Extended confirmed:** editable only by accounts that are at least 30 days old and have made at least 500 edits.
   - **Fully protected:** editable only by administrators.
 - **If you can't edit a page,** the Edit button shows "View source". Post your suggested change on the article's talk page instead, and record "I raised it on the talk page" on the card.
+
+<summary><h3>What is a talk page on Wikipedia?</h3></summary>
+<br>
+
+Every Wikipedia article has a talk page, linked by the “Talk” tab at the top of the article. Editors use it to discuss changes, raise concerns and reach agreement before or after editing the article. Everything posted there is public and kept in the page’s history, so earlier discussions stay available to read.
+
