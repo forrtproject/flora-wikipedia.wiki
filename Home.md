@@ -100,10 +100,12 @@ The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</
 
 </details>
 
+<details>
+<summary><h3>If a card is marked as audited, should I review it as well?</h3></summary>
+<br>
+You can, but it should not be your focus. Audited cards have been reviewed and audited by at least 3 people, so our trust in these decisions is fairly high. **If you disagree with a review**, then you should write your own review. 
 
 Potential questions to address: 
-
-- If a page is marked as audited, should I review it as well?
 
 - How do I review an article with multiple issues?
 
