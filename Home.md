@@ -50,7 +50,7 @@ Your entries are kept as a draft while you type. The card counts as reviewed onl
 
 </details>
 
-
+### Wikipedia
 <details>
 <summary><h3>I want to edit an article: Do I need a Wikipedia account?</h3></summary>
 
@@ -76,7 +76,7 @@ Every Wikipedia article has a talk page, linked by the "Talk" tab at the top of 
 </details>
 
 
-
+### FLoRA
 </details>
 
 <details>
@@ -100,6 +100,7 @@ The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</
 
 </details>
 
+### Working on the reviews
 <details>
 <summary><h3>If a card is marked as audited, should I review it as well?</h3></summary>
 <br>
