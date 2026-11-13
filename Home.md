@@ -120,7 +120,7 @@ Potential questions to address:
 
 
 
-About the dataset
+## About the dataset
 FLoRA Wikipedia uses the FORRT Library of Reproduction and Replication Attempts (FLoRA), which contains replications and reproductions of studies from many different areas of science.
 
 Replications are studies that intentionally repeat prior research to test whether the original findings hold. To be included in FLoRA, a study must:
@@ -134,5 +134,5 @@ Reproductions are attempts to computationally verify whether reported results ca
 Computational success: Were the original results obtained? (Computationally Successful vs Computational Issues) Robustness: Do results hold under reasonable alternative specifications? (Robust, Robustness Challenges, or Robustness Not Checked)
 Key distinction: If new data are collected or used (e.g., an additional decade of data), it is a replication. If the same data are re-analysed to verify the original results, it is a reproduction.
 
-Team
+##Team
 FloRA Wikipedia was made by (alphabetically) Prasad Chandrashekar, Josefina Weinerova, Lukas Wallrich and Bennet Strahmann. The full list of FORRT community and contributors to FLoRA can be found [here](https://forrt.org/contributors/?project=flora-forrt-library-of-replication-attempts).
