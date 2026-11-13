@@ -12,6 +12,7 @@ Your task is to read the card and the sources, and then decide. If an edit is ne
 
 You don't need technical skills. You do not need access to a Wikipedia account. You only need some time, and to be comfortable reading research papers. 
 <br>
+
 Take extra care with articles about living people and health topics, and don't review a card about your own work. The other pages of this wiki explain each step in more detail.
 
 
