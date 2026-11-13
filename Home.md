@@ -7,8 +7,12 @@ Many studies have failed to replicate their original findings. Yet, when Wikiped
 The toolkit is a set of review cards, one for each Wikipedia article. Each card shows the sentence that cites the original study, what the original and the replication found, and a suggestion for what, if anything, could change. AI prepared the cards, and nobody has checked them yet. They are a starting point, not an instruction.
 <br>
 
-Your task would be is to read the card and the sources, and then decide. If an edit is needed, you make it on Wikipedia yourself, in your own words. English Wikipedia does not allow AI-written article text. Then you record your decision on the card. Often deciding not to edit the Wikipedia is a common and useful answer: a failed replication does not by itself make a claim made in the Wikipedia article wrong.
-You don't need technical skills. You acesse to Wikipedia account, some time, and to be comfortable reading research papers. Take extra care with articles about living people and health topics, and don't review a card about your own work. The other pages of this wiki explain each step in more detail.
+Your task is to read the card and the sources, and then decide. If an edit is needed, you make it on Wikipedia yourself, in your own words. English Wikipedia does not allow AI-written article text. Then you record your decision in your review at the bottom of the card. Deciding not to edit the Wikipedia article is a common and useful answer: a failed replication does not, by itself, make a claim made in the Wikipedia article wrong.
+<br>
+
+You don't need technical skills. You do not need access to a Wikipedia account. You only need some time, and to be comfortable reading research papers. 
+<br>
+Take extra care with articles about living people and health topics, and don't review a card about your own work. The other pages of this wiki explain each step in more detail.
 
 
 
