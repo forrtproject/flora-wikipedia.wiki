@@ -139,7 +139,7 @@ Computational success: Were the original results obtained? (Computationally Succ
 Key distinction: If new data are collected or used (e.g., an additional decade of data), it is a replication. If the same data are re-analysed to verify the original results, it is a reproduction.
 
 ## Team
-FloRA Wikipedia was made by (alphabetically) Subramanya Prasad Chandrashekar, Josefina Weinerova, Lukas Wallrich and Bennet Strahmann. The full list of FORRT community and contributors to FLoRA can be found [here](https://forrt.org/contributors/?project=flora-forrt-library-of-replication-attempts).
+FloRA Wikipedia was made by Bennet Strahmann, Josefina Weinerova, Lukas Wallrich, and Subramanya Prasad Chandrashekar. The full list of FORRT community and contributors to FLoRA can be found [here](https://forrt.org/contributors/?project=flora-forrt-library-of-replication-attempts).
 
 
 ## Contact
