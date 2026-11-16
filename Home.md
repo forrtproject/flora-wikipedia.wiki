@@ -79,13 +79,13 @@ The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</
 
 ### Working on the reviews
 <details>
-<summary><h4>What do "Done" and "Review requested" mean?</h4></summary>
+<summary><h4>What do "Done" and "Second pass" mean?</h4></summary>
 <br>
-When you save a review, you choose between two buttons. **Save and mark done** means the work on the article is finished. **Save and request review** means you would like someone else to check or continue it; say in the notes what they should look at.
+When you save a review, you choose between two buttons. **Save and mark done** means the work on the article is finished. **Save for a second pass** means someone else should check your work or finish it, for example when you ran out of time partway through an edit; say in the notes what is left.
 <br><br>
-Cards with a review request appear under **Review requested** in the filters (Group progress). To pick one up, read the earlier notes, make any further changes on Wikipedia, then record your own review and mark it done, or request another review.
+Cards saved for a second pass appear under **Second pass** in the filters (Group progress). To pick one up, read the earlier notes, check or finish the work on Wikipedia, then record your own review and mark it done, or save it for another second pass.
 <br><br>
-Done cards stay in the list, but they should not be your focus. **If you disagree with a done card**, record your own review and request a review. A card's status always follows its most recent save.
+Done cards stay in the list, but they should not be your focus. **If you disagree with a done card**, record your own review and save it for a second pass. A card's status always follows its most recent save.
 
 </details>
 
@@ -114,7 +114,7 @@ Use the notes text box to record your assessment, the sources you checked, and a
 
 **Save**
 <br>
-Your entries are kept as a draft while you type. The card counts as reviewed only when you save it with **Save and mark done** or **Save and request review**. If no study has a final decision (only "Needs more checking first" or "Skip"), the button reads **Save review** and the card stays open for others. Cards you reviewed show **✓ you reviewed** in the list.
+Your entries are kept as a draft while you type. The card counts as reviewed only when you save it with **Save and mark done** or **Save for a second pass**. If no study has a final decision (only "Needs more checking first" or "Skip"), the button reads **Save review** and the card stays open for others. Cards you reviewed show **✓ you reviewed** in the list.
 
 </details>
 
