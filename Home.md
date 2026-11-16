@@ -79,9 +79,13 @@ The GitHub page <a href="https://github.com/forrtproject/flora-wikipedia">here</
 
 ### Working on the reviews
 <details>
-<summary><h4>If a card is marked as audited, should I review it as well?</h4></summary>
+<summary><h4>What do "Done" and "Review requested" mean?</h4></summary>
 <br>
-You can, but it should not be your focus. Audited cards have been reviewed and audited by at least 3 people, so our trust in these decisions is fairly high. **If you disagree with a review**, then you should write your own review. 
+When you save a review, you choose between two buttons. **Save and mark done** means the work on the article is finished. **Save and request review** means you would like someone else to check or continue it; say in the notes what they should look at.
+<br><br>
+Cards with a review request appear under **Review requested** in the filters (Group progress). To pick one up, read the earlier notes, make any further changes on Wikipedia, then record your own review and mark it done, or request another review.
+<br><br>
+Done cards stay in the list, but they should not be your focus. **If you disagree with a done card**, record your own review and request a review. A card's status always follows its most recent save.
 
 </details>
 
@@ -110,7 +114,7 @@ Use the notes text box to record your assessment, the sources you checked, and a
 
 **Save**
 <br>
-Your entries are kept as a draft while you type. The card counts as reviewed only when you click **Save review**. Reviewed cards show **✓ reviewed** in the list.
+Your entries are kept as a draft while you type. The card counts as reviewed only when you save it with **Save and mark done** or **Save and request review**. If no study has a final decision (only "Needs more checking first" or "Skip"), the button reads **Save review** and the card stays open for others. Cards you reviewed show **✓ you reviewed** in the list.
 
 </details>
 
