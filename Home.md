@@ -129,20 +129,29 @@ The review card changes based on the amount of issues (and missing citations). I
 
 
 ## About the dataset
-FLoRA Wikipedia uses the FORRT Library of Reproduction and Replication Attempts (FLoRA), which tracks numerical reproductions, robustness reproductions, and replications, linking each one to the original publication it tests. The goal is to increase the findability of repetition attempts and to enable meta-research on the repeatability of scientific findings, across disciplines, journals, and time.
+
+Wikipedia uses the FORRT Library of Reproduction and Replication Attempts (FLoRA), which tracks numerical reproductions, robustness reproductions, and replications, linking each one to the original publication it tests. The goal is to increase the findability of repetition attempts and to enable meta-research on the repeatability of scientific findings, across disciplines, journals, and time.
+
+**What is a replication?**
 
 Replications are studies that intentionally repeat prior research to test whether the original findings hold. To be included in FLoRA, a study must:
 
-Either self-identify as a replication (e.g., “replication of Author (Year)”) before reporting results — replication must be an aim, not just a result. Identify specific target study/studies that it replicates. Replicate a study or experiment, not just a single association or finding.
-Replications can range from close/direct (same methods, same population) to conceptual (testing the same hypothesis with different methods), as long as the above criteria are met. The plugin tags replication outcomes as Successful, Failed, or Mixed, based on how the replication authors characterise their results, usually in the abstract.
-Replication outcome coding relies on what replication authors say in the abstract. If this information was not available in the abstract, coders were directed to check the results section and supplementary materials. If there is no abstract or summary, coders have to summarise themselves. As coders cannot know all topics in depth and weigh claims, we have to do it formally. That means, 9/10 successfully replicated claims would be coded as “mixed” since the one failed claim could be crucial for the overall conclusion. If nothing is in abstract, discussion, or conclusion, then the study is coded as "descriptive only", indicating that the study explicitly did not aim to test the veracity of the original claim. This is very rare, and applies to e.g. qualitative replications, repeated reviews or a study that "replicated" an analysis of the composition of 911 calls in a different place and time.
+- Self-identify as a replication (e.g., "replication of Author (Year)") before reporting results. Replication must be an aim, not just a result.
+- Identify specific target study/studies that it replicates.
+- Replicate a study or experiment, not just a single association or finding.
 
-Or self-identify as a reproduction. Reproductions are attempts to computationally verify whether reported results can be obtained from the original study’s data and methods. Reproductions are coded along two dimensions:
+Replications can range from close/direct (same methods, same population) to conceptual (testing the same hypothesis with different methods), as long as the above criteria are met.
 
-Computational success: Were the original results obtained? (Computationally Successful vs Computational Issues). 
-Robustness: Do results hold under reasonable alternative specifications? (Robust, Robustness Challenges, or Robustness Not Checked). 
+Replication outcomes in FLoRA are tagged as Successful, Failed, or Mixed, based on how the replication authors characterise their results, usually in the abstract. More information on how different outcomes are coded is available [here](https://forrt.org/replication-hub/flora/).
 
-Key distinction: If new data are collected or used (e.g., an additional decade of data), it is a replication. If the same data are re-analysed to verify the original results, it is a reproduction.
+**What is a reproduction?**
+
+Reproductions are attempts to verify whether reported results can be obtained from the original study's data and methods. They are coded along two dimensions:
+
+- Computational success: Were the original results obtained? (Computationally reproducible, Computational issues, or Technical failure)
+- Robustness: Do results hold under reasonable alternative specifications? (Robust, Robustness Challenges, or Robustness Not Checked)
+
+**Key distinction:** If new data are collected or used (e.g., an additional decade of data), it is a replication. If the same data are re-analysed to verify the original results, it is a reproduction.
 
 ## Team
 FloRA Wikipedia was made by Bennet Strahmann, Josefina Weinerova, Lukas Wallrich, and Subramanya Prasad Chandrashekar. The full list of FORRT community and contributors to FLoRA can be found [here](https://forrt.org/contributors/?project=flora-forrt-library-of-replication-attempts).
