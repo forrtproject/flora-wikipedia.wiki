@@ -129,7 +129,7 @@ The review card changes based on the amount of issues (and missing citations). I
 
 
 ## About the dataset
-FLoRA Wikipedia uses the FORRT Library of Reproduction and Replication Attempts (FLoRA), which contains replications and reproductions of studies from many different areas of science.
+FLoRA Wikipedia uses the FORRT Library of Reproduction and Replication Attempts (FLoRA), which tracks numerical reproductions, robustness reproductions, and replications, linking each one to the original publication it tests. The goal is to increase the findability of repetition attempts and to enable meta-research on the repeatability of scientific findings, across disciplines, journals, and time.
 
 Replications are studies that intentionally repeat prior research to test whether the original findings hold. To be included in FLoRA, a study must:
 
