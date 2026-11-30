@@ -154,7 +154,7 @@ Reproductions are attempts to verify whether reported results can be obtained fr
 **Key distinction:** If new data are collected or used (e.g., an additional decade of data), it is a replication. If the same data are re-analysed to verify the original results, it is a reproduction.
 
 ## Team
-FloRA Wikipedia was made by Bennet Strahmann, Josefina Weinerova, Lukas Wallrich, and Subramanya Prasad Chandrashekar. The full list of FORRT community and contributors to FLoRA can be found [here](https://forrt.org/contributors/?project=flora-forrt-library-of-replication-attempts).
+FloRA Wikipedia was made (in alphabetical order) by Bennet Strahmann, Josefina Weinerova, Lukas Röseler, Lukas Wallrich, and Subramanya Prasad Chandrashekar. The full list of FORRT community and contributors to FLoRA can be found [here](https://forrt.org/contributors/?project=flora-forrt-library-of-replication-attempts).
 
 
 ## Contact
